@@ -1,6 +1,6 @@
 package dimah_ivt_25;
 // Класс -- структурный ссылочный тип данных
-import java.lang.String;
+
 
 /*
     public "+" - можно обращаться везде, из любого класса
@@ -74,6 +74,7 @@ public class Playing_card {
     
     // Преобразование данных в строку для чтения данных в строковом виде
     /// Метод при вызове возвращает строку с данными о карте
+    @Override
     public String toString(){
 
         String Suit_cart1 = "";
@@ -94,6 +95,6 @@ public class Playing_card {
             case 14: Cart_power1 = "Туз";   break;
         }
 
-        return String.format("Масть %s; Карта %s; Цвет %s;", Color1, Suit_cart1, Cart_power1);
+        return String.format("Масть %s; Карта %s; Цвет %s;", Suit_cart1, Cart_power1, Color1);
     }
 }
