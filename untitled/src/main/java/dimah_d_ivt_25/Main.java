@@ -52,10 +52,25 @@ public class Main {
                 n = sc.nextInt();   // Присвоение данных из консоли в переменную n
             }catch (InputMismatchException e) {   // Часть кода которая выполняется при ошибке
                 System.out.println("Ошибка: n должно быть целым числом числом");
-                System.exit(1); // Полное завершение программы
+                return; // Полное завершение программы
             }
-            int var = array_functions.input_selection();
-            double[] array = array_functions.fill_array(n, var); // Создание переменной массива размером n с данными
+            int var;
+            try {
+                var = array_functions.input_selection();
+            } catch (java.util.InputMismatchException e){
+                System.out.println("Ошибка: должно быть бинарное число");
+                return;
+            } catch (IllegalArgumentException e){
+                System.out.println("Ошибка: должно быть бинарное число");
+                return;
+            }
+            double[] array;
+            try {
+                array = array_functions.fill_array(n, var); // Создание переменной массива размером n с данными
+            } catch (java.util.InputMismatchException e) {
+                System.out.println("Ошибка: Должны быть число!!!");
+                return;
+            }
 
             System.out.println("Заполненный массив:");
             array_functions.print_array(array); // Вывод массива

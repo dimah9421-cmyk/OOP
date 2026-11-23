@@ -29,14 +29,11 @@ public class array_functions {
 
         double[] array = new double[length];    // Переменная типа массива с double типом переменных
         for (int i = 0; i < length; i++) {      // Цикл для заполнения массива с клавиатуры (пользователем)
-            try {
-                System.out.printf("x_%d = ", i + 1);
-                double el = sc.nextDouble();
-                array[i] = el;
-            } catch (java.util.InputMismatchException e) {
-                System.out.println("Ошибка: Должны быть число!!!");
-                break;
+            System.out.printf("x_%d = ", i + 1);
+            if (!sc.hasNextDouble()){           // Условие броска исключения
+                throw new java.util.InputMismatchException("Ошибка: Должно быть вещественное число");
             }
+            array[i] = sc.nextDouble();
         }
         return array;
     }
@@ -65,13 +62,15 @@ public class array_functions {
         int var = -1;   // Переменная для выбора пользователя
         System.out.println("Выберите способ заполнения массива");
         System.out.println("0 - массив заполнится автоматически, 1 - массив заполняете вы");
-        try {
-            while ((var != 0) && (var != 1)) {  // Бесконечный цикл пока не будет передано 0 or 1
-                System.out.println("Введите число 1 или 0");
-                var = sc.nextInt();
+        while ((var != 0) && (var != 1)) {  // Бесконечный цикл пока не будет передано 0 or 1
+            System.out.println("Введите число 1 или 0");
+            if (!sc.hasNextInt()){
+                throw new java.util.InputMismatchException("Ошибка: Должно быть бинарное число");
             }
-        }catch (java.util.InputMismatchException e){
-            System.out.println("Ошибка: Должно быть число");
+            var = sc.nextInt();
+            if (var != 0 && var != 1){
+                throw new IllegalArgumentException("Ошибка: Должно быть бинарное число");
+            }
         }
         return var;
     }
