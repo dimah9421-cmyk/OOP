@@ -30,7 +30,7 @@ OS:            Windows 10 10.0 amd64
 
 После установки системы сборки Gradle проверяем на исправность командой: gradle --version
 
-Создаем новый проект с системой сборки Gradle в редакторе кода IntelliJ IDEA![](file:///C:/Users/AACE~1/AppData/Local/Temp/lu11528n2fte.tmp/lu11528n2fto_tmp_9fc439b3.png)
+Создаем новый проект с системой сборки Gradle в редакторе кода IntelliJ IDEA![[Pasted image 20261124071232.png]]
 
 Компиляция проекта происходит по команде gradle build
 ```
@@ -81,8 +81,7 @@ Consider enabling configuration cache to speed up
 ```
 
 _Файловая система проекта с системой сборки Gradle_
-
-![640](file:///C:/Users/AACE~1/AppData/Local/Temp/lu11528n2fte.tmp/lu11528n2fto_tmp_24a58538.png) 
+![[Pasted image 20261124071244.png]]
 Ветвь проекта src делиться на main и test
 
 main/java – папка, которая хранит packege проекта, то есть основной класс программы и различные модули для работы основной программы

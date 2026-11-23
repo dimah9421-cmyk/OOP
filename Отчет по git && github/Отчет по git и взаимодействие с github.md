@@ -1,4 +1,3 @@
-# Отчет по git и взаимодействие с github
 
 ## Работа с git
 
@@ -76,7 +75,7 @@ ___
 
 Необходимо создать виртуальный репозиторий на https://github.com
 
-![](file:///C:/Users/AACE~1/AppData/Local/Temp/lu27888phi3f.tmp/lu27888phi3j_tmp_d558bc66.png)  ____
+![[Pasted image 20261124070355.png]]у  ____
 ### `git remote add origin <ссылка>`
 git remote – команда для управления сетевыми репозиториями  
 *add – указывает git-у новое подключение  
