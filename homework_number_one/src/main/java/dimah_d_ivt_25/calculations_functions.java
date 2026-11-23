@@ -22,17 +22,11 @@ public class calculations_functions {
 
         double denominator = 1;
 
-        try {
-            // Вычисляем знаменатель
-            denominator = (Math.pow(param_1, 4) / 2.0) + Math.pow(Math.sin(param_3), 2);
-            // Если знаменатель равен 0, искусственно вызываем ошибку
-            if (denominator == 0) {
-                throw new ArithmeticException("Деление на ноль");    // Вызов мат ошибки в ручную
-            }
-
-        } catch (ArithmeticException e) {
-            System.out.println("Ошибка: при текущих параметрах возникает деление на 0");
-            return  0;
+        // Вычисляем знаменатель
+        denominator = (Math.pow(param_1, 4) / 2.0) + Math.pow(Math.sin(param_3), 2);
+        // Если знаменатель равен 0, искусственно вызываем ошибку
+        if (denominator == 0) {
+            throw new ArithmeticException("Деление на ноль");    // Вызов мат ошибки в ручную
         }
         return (1 + Math.cos(param_2 - 2.0)) / denominator;
     }
