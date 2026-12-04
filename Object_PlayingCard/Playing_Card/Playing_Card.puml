@@ -5,13 +5,15 @@ class Playing_card{
   - Suit_cart: int
   - Cart_power: int
 
-  
   + Playing_card(suit_cart1, cart_power1: int)
   + Playing_card()
-  + сеттеры ()
-  + геттеры (): int
-  + getCart_color():String
-  String(): String
+  + setSuit_cart(Suit_card1: int)
+  + setCart_power(Cart_power1: int)
+  + getSuit_cart(): int
+  + getCart_power(): int
+  + getCart_color(): String
+  + String(): String
+  
 }
 
 @enduml

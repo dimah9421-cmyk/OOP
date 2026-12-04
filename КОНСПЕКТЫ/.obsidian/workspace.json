@@ -1,0 +1,216 @@
+{
+  "main": {
+    "id": "6cff7e2979be4fde",
+    "type": "split",
+    "children": [
+      {
+        "id": "c88c166e71894777",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f2ea766d12ab2450",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "КОНСПЕКТ - Тип enum в Java.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "КОНСПЕКТ - Тип enum в Java"
+            }
+          },
+          {
+            "id": "e641fc183dc7f12f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "КОНСПЕКТ ТЕРНАРНЫЙ ОПЕРАТОР.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "КОНСПЕКТ ТЕРНАРНЫЙ ОПЕРАТОР"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d6ddb60633fccd2d",
+    "type": "split",
+    "children": [
+      {
+        "id": "23d22184e4fcf380",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7d725e8492447904",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "85d182df8aafca6b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "a1a5098b44dbb068",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "6166f9f182776250",
+    "type": "split",
+    "children": [
+      {
+        "id": "f5743553368d831b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bad9361b5a9e49db",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "КОНСПЕКТ ТЕРНАРНЫЙ ОПЕРАТОР.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки"
+            }
+          },
+          {
+            "id": "2f947541d2559bb9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "КОНСПЕКТ ТЕРНАРНЫЙ ОПЕРАТОР.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки"
+            }
+          },
+          {
+            "id": "1b00ae5c1f13507a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "9c6e22ceea1d849e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "ba643b29b0357a24",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "КОНСПЕКТ ТЕРНАРНЫЙ ОПЕРАТОР.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "e641fc183dc7f12f",
+  "lastOpenFiles": [
+    "КОНСПЕКТ - Тип enum в Java.md",
+    "КОНСПЕКТ ТЕРНАРНЫЙ ОПЕРАТОР.md",
+    "КОНСПЕТ ПО ЭТАПАМ КОМПИЛЯЦИИ.md",
+    "КОНСПЕКТ ПО СТИЛЮ КОДИРОВАНИЯ (Style Guidelines) на Java.md",
+    "КОНСПЕКТ ФОРМАТИРОВАННЫЙ ВЫВОД В Java. Методы format() и printf().md",
+    "SRP (Single Responsibility Principle, принцип единственной ответственности).md",
+    "CamelCase (верблюжий регистр).md"
+  ]
+}
