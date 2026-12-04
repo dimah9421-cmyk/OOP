@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "КОНСПЕКТ ТЕРНАРНЫЙ ОПЕРАТОР.md",
+                "file": "КОНСПЕКТ ПО СТИЛЮ КОДИРОВАНИЯ (Style Guidelines) на Java.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "КОНСПЕКТ ТЕРНАРНЫЙ ОПЕРАТОР"
+              "title": "КОНСПЕКТ ПО СТИЛЮ КОДИРОВАНИЯ (Style Guidelines) на Java"
             }
           }
         ],
@@ -114,7 +114,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "КОНСПЕКТ ТЕРНАРНЫЙ ОПЕРАТОР.md",
+                "file": "КОНСПЕКТ ПО СТИЛЮ КОДИРОВАНИЯ (Style Guidelines) на Java.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -133,7 +133,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "КОНСПЕКТ ТЕРНАРНЫЙ ОПЕРАТОР.md",
+                "file": "КОНСПЕКТ ПО СТИЛЮ КОДИРОВАНИЯ (Style Guidelines) на Java.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -176,7 +176,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "КОНСПЕКТ ТЕРНАРНЫЙ ОПЕРАТОР.md",
+                "file": "КОНСПЕКТ ПО СТИЛЮ КОДИРОВАНИЯ (Style Guidelines) на Java.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
