@@ -4,39 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "c88c166e71894777",
+        "id": "94d8ef140d771329",
         "type": "tabs",
         "children": [
           {
-            "id": "f2ea766d12ab2450",
+            "id": "021cc29af8578e4e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "КОНСПЕКТ - Тип enum в Java.md",
+                "file": "КОНСПЕКТ - switch-case в Java.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "КОНСПЕКТ - Тип enum в Java"
-            }
-          },
-          {
-            "id": "e641fc183dc7f12f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "КОНСПЕКТ ПО СТИЛЮ КОДИРОВАНИЯ (Style Guidelines) на Java.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "КОНСПЕКТ ПО СТИЛЮ КОДИРОВАНИЯ (Style Guidelines) на Java"
+              "title": "КОНСПЕКТ - switch-case в Java"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -114,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "КОНСПЕКТ ПО СТИЛЮ КОДИРОВАНИЯ (Style Guidelines) на Java.md",
+                "file": "КОНСПЕКТ ФОРМАТИРОВАННЫЙ ВЫВОД В Java. Методы format() и printf().md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -133,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "КОНСПЕКТ ПО СТИЛЮ КОДИРОВАНИЯ (Style Guidelines) на Java.md",
+                "file": "КОНСПЕКТ ФОРМАТИРОВАННЫЙ ВЫВОД В Java. Методы format() и printf().md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -176,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "КОНСПЕКТ ПО СТИЛЮ КОДИРОВАНИЯ (Style Guidelines) на Java.md",
+                "file": "КОНСПЕКТ ФОРМАТИРОВАННЫЙ ВЫВОД В Java. Методы format() и printf().md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -203,13 +188,17 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "e641fc183dc7f12f",
+  "active": "021cc29af8578e4e",
   "lastOpenFiles": [
-    "КОНСПЕКТ - Тип enum в Java.md",
-    "КОНСПЕКТ ТЕРНАРНЫЙ ОПЕРАТОР.md",
-    "КОНСПЕТ ПО ЭТАПАМ КОМПИЛЯЦИИ.md",
+    "КОНСПЕКТ Области памяти в JVM — Stack, Heap, Metaspace.md",
+    "КОНСПЕКТ ПО ЭТАПАМ КОМПИЛЯЦИИ.md",
     "КОНСПЕКТ ПО СТИЛЮ КОДИРОВАНИЯ (Style Guidelines) на Java.md",
-    "КОНСПЕКТ ФОРМАТИРОВАННЫЙ ВЫВОД В Java. Методы format() и printf().md",
+    "КОНСПЕКТ - ФОРМАТИРОВАННЫЙ ВЫВОД В Java. Методы format() и printf().md",
+    "КОНСПЕКТ - ТЕРНАРНЫЙ ОПЕРАТОР.md",
+    "КОНСПЕКТ - switch-case в Java.md",
+    "КОНСПЕКТ - ArrayList в Java..md",
+    "КОНСПЕКТ - String в Java..md",
+    "КОНСПЕКТ - Тип enum в Java.md",
     "SRP (Single Responsibility Principle, принцип единственной ответственности).md",
     "CamelCase (верблюжий регистр).md"
   ]
