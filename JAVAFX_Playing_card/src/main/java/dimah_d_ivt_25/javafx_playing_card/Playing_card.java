@@ -87,22 +87,20 @@ public class Playing_card {
 
         String Suit_cart1 = "";
         switch (this.Suit_cart){
-            case 1: Suit_cart1 = "Крести";break;
-            case 2: Suit_cart1 = "Пики";  break;
-            case 3: Suit_cart1 = "Черви"; break;
-            case 4: Suit_cart1 = "Бубны"; break;
+            case 1: Suit_cart1 = "♣"; break;
+            case 2: Suit_cart1 = "♠"; break;
+            case 3: Suit_cart1 = "♥"; break;
+            case 4: Suit_cart1 = "♦"; break;
         }
-
-        String Color1 = getCart_color();
 
         String Power_cart1 = String.format("%d",Power_cart);
         switch (this.Power_cart){
-            case 11: Power_cart1 = "Валет"; break;
-            case 12: Power_cart1 = "Дама";  break;
-            case 13: Power_cart1 = "Король";break;
-            case 14: Power_cart1 = "Туз";   break;
+            case 11: Power_cart1 = "J"; break;
+            case 12: Power_cart1 = "Q"; break;
+            case 13: Power_cart1 = "K"; break;
+            case 14: Power_cart1 = "A"; break;
         }
 
-        return String.format("Масть %s; Карта %s; Цвет %s;", Suit_cart1, Power_cart1, Color1);
+        return String.format("%s; %s;", Suit_cart1, Power_cart1);
     }
 }
