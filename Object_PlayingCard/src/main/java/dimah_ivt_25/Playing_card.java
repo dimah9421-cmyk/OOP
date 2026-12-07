@@ -7,26 +7,33 @@ package dimah_ivt_25;
     protected "#" - можно обращаться только потомкам данного класса (наследникам)
     privet "-" - можно обращаться только внутри данного класса
  */
+import java.awt.*;
+import java.util.Random;
 
 // Игральная карта
 public class Playing_card {
 
-    private int Suit_cart, Cart_power;   // Масть и мощность карты
+    private int Suit_cart, Power_cart;   // Масть и мощность карты
 
     // Конструктор
     /// Метод инициализирует объект с переданными данными
     /// @param suit_cart1 - переданная масть карты
-    /// @param cart_power1 - переданная мощность карты
-    public Playing_card(int suit_cart1, int cart_power1){
+    /// @param power_cart1 - переданная мощность карты
+    public Playing_card(int suit_cart1, int power_cart1){
         setSuit_cart(suit_cart1);
-        setCart_power(cart_power1);
+        setCart_power(power_cart1);
     }
 
     // Конструктор
     /// Метод инициализирует обЪект без переданных данных
-    public Playing_card(){
-        Suit_cart = 1;
-        Cart_power = 6;
+    public Playing_card() {
+        Random rand = new Random(); // Инициализация генератора псевдо-случайных чисел
+
+        int randSuit = rand.nextInt(4) + 1;   // От 1 до 4 включительно
+        int randPower = rand.nextInt(9) + 6;  // От 6 до 14 включительно
+
+        setSuit_cart(randSuit);
+        setCart_power(randPower);
     }
 
     // Сеттер для масти карты
@@ -43,12 +50,12 @@ public class Playing_card {
     // Сеттер для мощности карты
     /// Метод записывает данные о мощности карты в объект, если данные переданы корректно
     /// Метод может кинуть исключение если переданные данные 14 </> 6
-    /// @param Cart_power1 - переданные данные о мощности карты
-    public void setCart_power(int Cart_power1){
-        if ((Cart_power1 < 6) || (Cart_power1 > 14)){
+    /// @param Power_cart1 - переданные данные о мощности карты
+    public void setCart_power(int Power_cart1){
+        if ((Power_cart1 < 6) || (Power_cart1 > 14)){
             throw new IllegalArgumentException("Ошибка: Мощность карты должна быть от 6 до 14 ");
         }
-        this.Cart_power = Cart_power1;
+        this.Power_cart = Power_cart1;
     }
 
     // Геттер для масти карты
@@ -57,21 +64,21 @@ public class Playing_card {
 
     // Геттер для мощности карты
     /// Метод при вызове возвращает значение мощности карты
-    public int getCart_power(){ return Cart_power;}
+    public int getCart_power(){ return Power_cart;}
 
     // Геттер для цвета масти карты
     /// Метод при вызове возращает цвет масти карты
-    public String getCart_color(){
+    public Color getCart_color(){
         // Если пики или крести, то черный
         if (Suit_cart == 1 || Suit_cart == 2){
-            return  "Черный";
+            return Color.BLACK;
         }
         // Иначе красный
         else{
-            return  "Красный";
+            return  Color.RED;
         }
     }
-    
+
     // Преобразование данных в строку для чтения данных в строковом виде
     /// Метод при вызове возвращает строку с данными о карте
     @Override
@@ -79,22 +86,20 @@ public class Playing_card {
 
         String Suit_cart1 = "";
         switch (this.Suit_cart){
-            case 1: Suit_cart1 = "Крести";break;
-            case 2: Suit_cart1 = "Пики";  break;
-            case 3: Suit_cart1 = "Черви"; break;
-            case 4: Suit_cart1 = "Бубны"; break;
+            case 1: Suit_cart1 = "♣"; break;
+            case 2: Suit_cart1 = "♠"; break;
+            case 3: Suit_cart1 = "♥"; break;
+            case 4: Suit_cart1 = "♦"; break;
         }
 
-        String Color1 = getCart_color();
-
-        String Cart_power1 = String.format("%d",Cart_power);
-        switch (this.Cart_power){
-            case 11: Cart_power1 = "Валет"; break;
-            case 12: Cart_power1 = "Дама";  break;
-            case 13: Cart_power1 = "Король";break;
-            case 14: Cart_power1 = "Туз";   break;
+        String Power_cart1 = String.format("%d",Power_cart);
+        switch (this.Power_cart){
+            case 11: Power_cart1 = "J"; break;
+            case 12: Power_cart1 = "Q"; break;
+            case 13: Power_cart1 = "K"; break;
+            case 14: Power_cart1 = "A"; break;
         }
 
-        return String.format("Масть %s; Карта %s; Цвет %s;", Suit_cart1, Cart_power1, Color1);
+        return String.format("%s %s;", Power_cart1, Suit_cart1);
     }
 }

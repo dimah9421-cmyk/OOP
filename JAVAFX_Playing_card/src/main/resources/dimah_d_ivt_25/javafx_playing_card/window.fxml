@@ -5,14 +5,10 @@
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 
-
-<AnchorPane prefHeight="547.0" prefWidth="675.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="dimah_d_ivt_25.javafx_playing_card.WindowController">
+<AnchorPane prefHeight="547.0" prefWidth="695.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="dimah_d_ivt_25.javafx_playing_card.WindowController">
    <children>
-      <Label layoutX="109.0" layoutY="229.0" prefHeight="45.0" prefWidth="72.0" text="Label" />
-      <Button layoutX="105.0" layoutY="342.0" mnemonicParsing="false" prefHeight="45.0" prefWidth="148.0" text="Button" />
-      <Button layoutX="399.0" layoutY="342.0" mnemonicParsing="false" prefHeight="45.0" prefWidth="148.0" text="Button" />
-      <TextField layoutX="103.0" layoutY="283.0" prefHeight="26.0" prefWidth="72.0" />
-      <TextField layoutX="397.0" layoutY="283.0" />
-      <Label layoutX="437.0" layoutY="229.0" prefHeight="45.0" prefWidth="72.0" text="Label" />
+      <Button fx:id="Random_Button" layoutX="264.0" layoutY="354.0" mnemonicParsing="false" onAction="#onRandomButton" prefHeight="45.0" prefWidth="148.0" text="Случайная карта" AnchorPane.rightAnchor="263.0" AnchorPane.topAnchor="354.0" />
+      <TextField fx:id="texting" layoutX="262.0" layoutY="128.0" prefHeight="207.0" prefWidth="152.0" AnchorPane.rightAnchor="261.0" AnchorPane.topAnchor="128.0" />
+      <Label  fx:id="rand_label" cache="true" layoutX="245.0" layoutY="53.0" prefHeight="88.0" prefWidth="185.0" text="Случайная карта для фокуса" AnchorPane.rightAnchor="245.0" AnchorPane.topAnchor="53.0" />
    </children>
 </AnchorPane>

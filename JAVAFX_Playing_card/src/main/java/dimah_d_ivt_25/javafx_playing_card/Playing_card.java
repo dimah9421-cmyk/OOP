@@ -1,14 +1,13 @@
 package dimah_d_ivt_25.javafx_playing_card;
 // Класс -- структурный ссылочный тип данных
 
-
 /*
     public "+" - можно обращаться везде, из любого класса
     protected "#" - можно обращаться только потомкам данного класса (наследникам)
     privet "-" - можно обращаться только внутри данного класса
  */
 
-import java.util.ArrayList;
+import java.awt.*;
 import java.util.Random;
 
 // Игральная карта
@@ -69,14 +68,14 @@ public class Playing_card {
 
     // Геттер для цвета масти карты
     /// Метод при вызове возращает цвет масти карты
-    public String getCart_color(){
+    public Color getCart_color(){
         // Если пики или крести, то черный
         if (Suit_cart == 1 || Suit_cart == 2){
-            return  "Черный";
+            return Color.BLACK;
         }
         // Иначе красный
         else{
-            return  "Красный";
+            return  Color.RED;
         }
     }
 
@@ -101,6 +100,6 @@ public class Playing_card {
             case 14: Power_cart1 = "A"; break;
         }
 
-        return String.format("%s; %s;", Suit_cart1, Power_cart1);
+        return String.format("%s %s", Power_cart1, Suit_cart1);
     }
 }
