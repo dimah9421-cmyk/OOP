@@ -100,6 +100,6 @@ public class Playing_card {
             case 14: Power_cart1 = "A"; break;
         }
 
-        return String.format("%s %s;", Power_cart1, Suit_cart1);
+        return String.format("%s %s", Power_cart1, Suit_cart1);
     }
 }

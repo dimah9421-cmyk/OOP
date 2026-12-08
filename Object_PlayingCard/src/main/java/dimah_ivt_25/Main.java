@@ -35,8 +35,12 @@ public class Main {
         // Вывод массива
         for (int i = 0; i < 36; i++) {
             // get() - метод для поссылочному обращению к элементу динамического списка ArrayList
-            IO.println(deck.get(i).toString());
+            System.out.printf("%s ",deck.get(i).toString());
+            if ((i + 1) % 9 == 0)
+                IO.println();
+
         }
+        IO.println();
         // Начальные карты для игры (6 радомных карт)
         ArrayList<Playing_card> Cards_for_game = new work_to_Playingcards().get_start_cards(deck);
 
