@@ -16,7 +16,7 @@ public class Wizard extends Character {
     /// Конструктор для персонажа класса Wizard
     Wizard(){
         setMana(100);
-        setDamageOfMagic(7);
+        setDamageOfMagic(20);
     }
 
     /// Конструктор для персонажа класса Wizard
@@ -82,6 +82,6 @@ public class Wizard extends Character {
     /// Метод возвращающий строну со всеми значениями в полях объекта класса
     @Override
     public String toString(){
-        return String.format("%s, mana = %d, damageOfMagic",super.toString(), getMana(), getDamageOfMagic());
+        return String.format("%s, mana = %d, damageOfMagic = %d",super.toString(), getMana(), getDamageOfMagic());
     }
 }
