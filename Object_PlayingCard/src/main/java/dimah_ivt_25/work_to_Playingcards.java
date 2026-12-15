@@ -13,7 +13,7 @@ public class work_to_Playingcards {
         for (int suit = 1; suit <= 4; suit++) {          // Цикл по 4 мастям
             for (int power = 6; power <= 14; power++) {  // Цикл по мощности от 6 до Туза (14)
                 Playing_card card = new Playing_card();  // Создаем объект
-                card.setSuit_cart(suit);                 // Заполняем поле масти нашей карты
+                card.setSuitCart(suit);                 // Заполняем поле масти нашей карты
                 card.setCart_power(power);               // Заполняем поле мощности нашей карты
                 deck.add(card);  // Добавляем в конец списка значения переменной card
             }

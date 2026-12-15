@@ -1,7 +1,6 @@
 package dimah_ivt_25;
 
 import java.util.ArrayList;
-import java.util.Random;
 
 public class Main {
     static void main(String[] args) {
@@ -21,7 +20,7 @@ public class Main {
             // Переназначаем поле мощности объекта (с короля на даму)
             card3.setCart_power(12);
             // Вывод сеттера масти карты (черви/3)
-            IO.println(card3.getSuit_cart());
+            IO.println(card3.getSuitCart());
             // Вывод сеттера мощности карты (дама/12)
             IO.println(card3.getCart_power());
             IO.println(card3);  // Вывод строки
@@ -57,6 +56,6 @@ public class Main {
         for (int i = 0; i < 3; i++) {   // Запись в массив 3 карты валета пики
             deck1[i] = new Playing_card(2,12);
         }
-        deck1[0].setSuit_cart(1);   // Замена первой карты в массиве на вальта крести
+        deck1[0].setSuitCart(1);   // Замена первой карты в массиве на вальта крести
     }
 }
