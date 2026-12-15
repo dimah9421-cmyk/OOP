@@ -5,7 +5,7 @@
 Он используется как альтернатива конструкции `if-else`, особенно когда необходимо сравнить одну переменную с несколькими конкретными значениями.
 ### 2. Общий синтаксис
 
-```
+```java
 switch (переменная) {
     case значение1:
         // код
@@ -43,7 +43,7 @@ switch (переменная) {
 
 Пример:
 
-```
+```java
 int number = 1;
 
 switch (number) {
@@ -74,7 +74,7 @@ switch (number) {
 
 Пример:
 
-```
+```java
 int day = 10;
 
 switch (day) {
@@ -103,7 +103,7 @@ switch (day) {
 
 Пример:
 
-```
+```java
 String color = "red";
 
 switch (color) {
@@ -136,7 +136,7 @@ switch (color) {
 
 Пример:
 
-```
+```java
 enum Status {
     NEW, PROCESSING, DONE
 }
@@ -174,7 +174,7 @@ public class Main {
 
 Пример:
 
-```
+```java
 int number = 2;
 
 String result = switch (number) {
@@ -210,3 +210,58 @@ System.out.println(result);
 - При работе с перечислениями `enum`.
     
 - При выборе действий в зависимости от статуса или типа объекта.
+
+### 10. **Switch как оператор (statement)**
+
+Обычный `switch` выполняет определённый блок команд.
+
+```java
+int day = 2;
+
+switch (day) {
+    case 1:
+        System.out.println("Понедельник");
+        break;
+    case 2:
+        System.out.println("Вторник");
+        break;
+    default:
+        System.out.println("Другой день");
+}
+```
+
+Особенности:
+
+- Не возвращает значение.
+    
+- Использует `case`, `break`, `default`.
+    
+- Может выполнять несколько команд внутри одного `case`.
+    
+- Без `break` возможно проваливание (fall-through) в следующий `case`.
+
+### 11. **Switch как выражение (expression)**
+
+`switch` может возвращать значение, которое можно записать в переменную.
+
+```java
+int day = 2;
+
+String result = switch (day) {
+    case 1 -> "Понедельник";
+    case 2 -> "Вторник";
+    default -> "Другой день";
+};
+
+System.out.println(result);
+```
+
+Особенности:
+
+- Обязательно возвращает значение.
+    
+- Использует стрелку `->`.
+    
+- Не требует `break`.
+    
+- Все возможные варианты должны возвращать значение (например, через `default`).

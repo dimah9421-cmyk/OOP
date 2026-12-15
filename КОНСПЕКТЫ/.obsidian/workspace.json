@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "КОНСПЕКТ - ТЕРНАРНЫЙ ОПЕРАТОР.md",
+                "file": "КОНСПЕКТ ПО ЭТАПАМ КОМПИЛЯЦИИ.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "КОНСПЕКТ - ТЕРНАРНЫЙ ОПЕРАТОР"
+              "title": "КОНСПЕКТ ПО ЭТАПАМ КОМПИЛЯЦИИ"
             }
           }
         ]
@@ -191,13 +191,13 @@
   "active": "021cc29af8578e4e",
   "lastOpenFiles": [
     "КОНСПЕКТ - ФОРМАТИРОВАННЫЙ ВЫВОД В Java. Методы format() и printf().md",
-    "КОНСПЕКТ ПО СТИЛЮ КОДИРОВАНИЯ (Style Guidelines) на Java.md",
+    "КОНСПЕКТ - String в Java..md",
     "КОНСПЕКТ - switch-case в Java.md",
-    "КОНСПЕКТ Области памяти в JVM — Stack, Heap, Metaspace.md",
+    "КОНСПЕКТ - ArrayList в Java..md",
     "КОНСПЕКТ ПО ЭТАПАМ КОМПИЛЯЦИИ.md",
     "КОНСПЕКТ - ТЕРНАРНЫЙ ОПЕРАТОР.md",
-    "КОНСПЕКТ - ArrayList в Java..md",
-    "КОНСПЕКТ - String в Java..md",
+    "КОНСПЕКТ ПО СТИЛЮ КОДИРОВАНИЯ (Style Guidelines) на Java.md",
+    "КОНСПЕКТ Области памяти в JVM — Stack, Heap, Metaspace.md",
     "КОНСПЕКТ - Тип enum в Java.md",
     "SRP (Single Responsibility Principle, принцип единственной ответственности).md",
     "CamelCase (верблюжий регистр).md"
