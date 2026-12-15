@@ -13,7 +13,7 @@ public class works_file {
     /// Функция для очистки файла (удаления данных из файла)
     /// Функция может вызвать исключение если нет доступа к файлу
     /// Возможно исключение throws IOException
-    static void clear_file_open_array(String filename1){
+    static void clearFileOpenArray(String filename1){
         // Проверка исключения (пытаемся открыть файл для его очистки
         try (java.io.FileWriter writer = new java.io.FileWriter(filename1,false)){
         } catch (IOException e){    // Обработка исключений
@@ -25,7 +25,7 @@ public class works_file {
     /// Функция может вызвать исключение если нет доступа к файлу
     /// @param array - переменная массив типа double - сам массив для записи
     /// Возможно исключение throws IOException
-    static void print_in_readFile(String filename1, double[] array){ // Искул.чение при невозможности открыть фвйл
+    static void printInReadfile(String filename1, double[] array){ // Искул.чение при невозможности открыть фвйл
         // Если массив пуст или вообще не выделен - завершаем функцию
         if (array == null || (array.length == 0)) return;
 
@@ -38,7 +38,7 @@ public class works_file {
                     out.println("");
             }
             // Вывод последнего элемента массива(с арифметическими знаками) и суммы корней
-            out.printf("sqrt(10 + %.2f ** 2) = %.2f;\n\n", array[array.length - 1], Calc.Sum_sqrt(array));
+            out.printf("sqrt(10 + %.2f ** 2) = %.2f;\n\n", array[array.length - 1], Calc.sumSqrt(array));
         } catch (IOException e) {   // Обработка исключения
             System.err.println("Ошибка записи в файл ");
         }
@@ -48,7 +48,7 @@ public class works_file {
     /// Функция может вызвать исключение если нет доступа к файлу
     /// @param array - массив типа double для взятия данных
     /// Возможно исключение throws IOException
-    static void print_el_array_in_file(String filename1, double[] array){
+    static void printElArrayInFile(String filename1, double[] array){
         // Если массив пуст или не выделен, то завершаем функцию
         if (array == null || array.length == 0) return;
         // Проверка исключения (попытка открыть файл для записи)
@@ -67,7 +67,7 @@ public class works_file {
     /// Функция может вызвать исключение если не доступа к файлу
     /// @return либо считанный массив, либо пустой массив
     /// Возможно исключение throws IOException
-    static double[] read_file(String filename1){
+    static double[] readFile(String filename1){
 
         int length = 0; // Переменная - длина строки в файле
         try (Scanner sc = new Scanner(new File(filename1))) {
@@ -99,7 +99,7 @@ public class works_file {
     /// Функция может вызвать исключение если не доступа к файлу
     /// @return либо считанный массив, либо пустой массив
     /// Возможно исключение throws IOException
-    static ArrayList<Double> read_file_to_Arraylist(String filename1){
+    static ArrayList<Double> readFileToArraylist(String filename1){
         ArrayList<Double> array = new ArrayList<Double>();
         try (Scanner sc = new Scanner(new File(filename1))) {
             while (sc.hasNextDouble()) {

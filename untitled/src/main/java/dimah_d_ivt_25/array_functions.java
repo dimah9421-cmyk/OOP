@@ -92,8 +92,8 @@ public class array_functions {
         // assert - проверяет логику заданных условий
         // Если True то алгоритм работы программы идет дольше
         // Иначе выводит сообщение о ошибке работы функции вычисления
-        assert Math.abs(Calc.Sum_sqrt(new double[] {1, 1, 1}) - 9.949) < 0.001 : "Ошибка вычисления функции";
-        assert Math.abs(Calc.Sum_sqrt(new double[] {0, 0, 0}) - 9.486) < 0.001 : "Ошибка вычисления функции";
-        assert Math.abs(Calc.Sum_sqrt(new double[] {1, 2, 3}) - 11.417) < 0.001 : "Ошибка вычисления функции";
+        assert Math.abs(Calc.sumSqrt(new double[] {1, 1, 1}) - 9.949) < 0.001 : "Ошибка вычисления функции";
+        assert Math.abs(Calc.sumSqrt(new double[] {0, 0, 0}) - 9.486) < 0.001 : "Ошибка вычисления функции";
+        assert Math.abs(Calc.sumSqrt(new double[] {1, 2, 3}) - 11.417) < 0.001 : "Ошибка вычисления функции";
     }
 }
