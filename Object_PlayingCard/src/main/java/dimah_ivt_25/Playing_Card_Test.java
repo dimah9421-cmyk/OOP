@@ -23,9 +23,10 @@ public class Playing_Card_Test{
         assert "10 ♠".equals(card1.toString()): "Ошибка, неверный возврат строки";
 
         try {
-            Playing_card card3 = new Playing_card(5, 10);
-            assert false : "Ошибка: Не возникло исключение при неверной масти";
-        } catch (IllegalArgumentException e) {
+            Playing_card card3 = new Playing_card(5, 10);   // Создаем объект передав в конструктор не корректные значения
+            assert false : "Ошибка: Не возникло исключение при неверной масти"; // Если при вызове конструктора не вызвалось исключение,
+                                                                                // то бросается другое исключение
+        } catch (IllegalArgumentException e) {      // Реагируем на исключение вызванное не корректными параметрами в конструкторе
             System.out.println("Тест пройден: неверная масть обработана");
         }
 
