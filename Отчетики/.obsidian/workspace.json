@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "13c0e9720eebda89",
+        "id": "a8049ac0316911e5",
         "type": "tabs",
         "children": [
           {
-            "id": "20197da76d09da47",
+            "id": "e4d5fee6e34515e7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "idea/Конспект и отчёт по среде разработки IntelliJ IDEA для Java.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Конспект и отчёт по среде разработки IntelliJ IDEA для Java"
+              "title": "Новая вкладка"
             }
           }
         ]
@@ -72,8 +68,8 @@
               "state": {
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
-                "showSearch": false,
-                "searchQuery": ""
+                "showSearch": true,
+                "searchQuery": "ide"
               },
               "icon": "lucide-folder-closed",
               "title": "Файловый менеджер"
@@ -189,12 +185,14 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "20197da76d09da47",
+  "active": "e4d5fee6e34515e7",
   "lastOpenFiles": [
-    "Pasted image 20261217002412.png",
-    "Pasted image 20261217002330.png",
-    "Pasted image 20261217002203.png",
-    "Pasted image 20261217002134.png",
+    "idea/Конспект и отчёт по среде разработки IntelliJ IDEA для Java.md",
+    "git/Отчет по git и взаимодействие с github.md",
+    "idea/Pasted image 20261217002412.png",
+    "idea/Pasted image 20261217002330.png",
+    "idea/Pasted image 20261217002203.png",
+    "idea/Pasted image 20261217002134.png",
     "отчет по gradle/Отчет по gradle.md",
     "отчет по gradle/Pasted image 20261217001843.png",
     "отчет по gradle/Pasted image 20261217001656.png",
@@ -202,9 +200,6 @@
     "отчет по gradle/Pasted image 20261217001429.png",
     "отчет по gradle/Pasted image 20261217000542.png",
     "отчет по gradle/Pasted image 20261217000304.png",
-    "отчет по gradle/Pasted image 20261217000141.png",
-    "git/Отчет по git и взаимодействие с github.md",
-    "idea/Конспект и отчёт по среде разработки IntelliJ IDEA для Java.md",
     "file:C:/Users/Dmitriy/Desktop/OOP/отчет по gradle/Отчет по gradle.md",
     "idea",
     "Без названия.canvas",

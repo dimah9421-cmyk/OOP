@@ -111,6 +111,7 @@ System.out.println(text.length());
 
 Результат:
 
+
 ```
 6
 ```
